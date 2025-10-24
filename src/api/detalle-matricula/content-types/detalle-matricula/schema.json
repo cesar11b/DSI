@@ -1,0 +1,28 @@
+{
+  "kind": "collectionType",
+  "collectionName": "detalle_matriculas",
+  "info": {
+    "singularName": "detalle-matricula",
+    "pluralName": "detalle-matriculas",
+    "displayName": "DetalleMatricula"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "EstadoDeMatricula": {
+      "type": "boolean"
+    },
+    "asignatura": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::asignatura.asignatura"
+    },
+    "matricula": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::matricula.matricula"
+    }
+  }
+}
